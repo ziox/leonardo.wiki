@@ -197,7 +197,6 @@ As output, the program generates a .yml file that can be used in ArUco.
 
 <img src="https://dl.dropboxusercontent.com/u/52788948/Architettura.png" title="Project architecture">
 
-(TODO classes vs actor model)
 
 ### Marker Detector
 
